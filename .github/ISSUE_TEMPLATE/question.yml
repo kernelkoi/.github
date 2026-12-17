@@ -1,0 +1,41 @@
+name: General Question
+description: Ask a usage question or request help with a project
+title: "[Question]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your question. Please include enough detail for the maintainer to understand your setup.
+        Do not include secrets, tokens, personal data, or local paths.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What are you trying to do, and where are you stuck?
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried?
+      description: Commands run, documentation read, or workarounds attempted.
+    validations:
+      required: false
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, project version or commit, and runtime or tool versions.
+      placeholder: |
+        - OS:
+        - Version / commit:
+        - Runtime / tool versions:
+    validations:
+      required: false
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and the project documentation and did not find an answer.
+          required: true

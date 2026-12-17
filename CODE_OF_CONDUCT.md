@@ -41,7 +41,8 @@ Examples of unacceptable behavior include:
 Community leaders are responsible for clarifying and enforcing our standards of
 acceptable behavior and will take appropriate and fair corrective action in
 response to any behavior that they deem inappropriate, threatening, offensive,
-or harmful.
+or harmful. For repositories in this account, the community leader is the
+repository maintainer ([@kernelkoi](https://github.com/kernelkoi)).
 
 Community leaders have the right and responsibility to remove, edit, or reject
 comments, commits, code, wiki edits, issues, and other contributions that are
@@ -58,14 +59,30 @@ representative at an online or offline event.
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the community leaders responsible for enforcement through GitHub's
-[report abuse](https://github.com/contact/report-abuse) form.
+### Where to report
 
-All complaints will be reviewed and investigated promptly and fairly.
+Choose the channel that matches the situation:
 
-All community leaders are obligated to respect the privacy and security of the
-reporter of any incident.
+- **Conduct inside this account's repositories** (issues, pull requests,
+  discussions, or commit comments): use GitHub's **Report content** menu on the
+  item. If **Report to repository admins** is offered, the report goes privately
+  to the maintainer, who reviews it and moderates the content. If that option is
+  not offered, or the concern is not tied to a specific item, you may open an
+  issue in [kernelkoi/.github](https://github.com/kernelkoi/.github/issues) —
+  but include only details you are comfortable sharing publicly.
+- **Anything sensitive** (harassment, threats, doxxing, or other behavior you do
+  not want to post publicly): use GitHub's
+  [report abuse](https://github.com/contact/report-abuse) form. Reports sent
+  through this form are handled by GitHub Support, not by the maintainer, and
+  the maintainer cannot see them.
+- **Security vulnerabilities**: do not use this process; follow
+  [SECURITY.md](SECURITY.md).
+
+All reports received by the maintainer will be reviewed and investigated
+promptly and fairly.
+
+The maintainer is obligated to respect the privacy and security of the reporter
+of any incident.
 
 ## Enforcement Guidelines
 

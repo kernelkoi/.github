@@ -5,9 +5,9 @@ This account hosts personal open-source projects maintained on a best-effort bas
 ## Where to get help
 
 - **Documentation**: start with the repository's `README.md` and any `docs/` folder.
-- **Bugs**: open an issue using the bug report template, including steps to reproduce and environment details.
-- **Feature requests**: open an issue using the feature request template; describe the problem before the proposed solution.
-- **Questions and usage help**: if the repository has GitHub Discussions enabled, ask there; otherwise open an issue in that repository.
+- **Questions and usage help**: if the repository has GitHub Discussions enabled, ask there; otherwise open an issue using the **General Question** template.
+- **Bugs**: open an issue using the **Bug Report** template, including steps to reproduce and environment details.
+- **Feature requests**: open an issue using the **Feature Request** template; describe the problem before the proposed solution.
 - **Security vulnerabilities**: do not open a public issue. Follow [SECURITY.md](SECURITY.md).
 - **Code of conduct concerns**: follow [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 

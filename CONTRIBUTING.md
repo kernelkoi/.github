@@ -28,6 +28,17 @@ Use [Conventional Commits](https://www.conventionalcommits.org/) where practical
 
 Common types: `feat`, `fix`, `docs`, `test`, `refactor`, `chore`, `ci`. Write the summary in the imperative mood and keep the subject line short.
 
+## AI-assisted contributions
+
+AI-assisted work is welcome under the same standards as any other contribution:
+
+- **You own the change.** Review every line before submitting and be able to explain what it does and why.
+- **Test for real.** Run the project's tests and checks yourself, and report what actually ran, including skipped or failing checks. Do not claim a check passed without running it.
+- **No unreviewed bulk output.** Keep pull requests focused, and do not file AI-generated issues or pull requests that have not been checked against the codebase.
+- **Protect privacy.** Do not paste credentials, tokens, private data, or other people's personal information into AI tools, commits, issues, or logs.
+- **Check security and licensing.** Review generated code and dependencies for vulnerabilities, unwanted telemetry or network calls, and license compatibility.
+- **Same review process.** Maintainers review AI-assisted contributions like any other; generated code gets no shortcuts.
+
 ## Licensing of contributions
 
 Unless a repository states otherwise, contributions are accepted under the license of that repository.
